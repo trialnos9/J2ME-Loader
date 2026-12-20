@@ -63,6 +63,7 @@ jobs:
         with:
           name: apks
           path: dist/*.apk
+          retention-days: 3
 
       - name: Recreate continuous tag
         env:
